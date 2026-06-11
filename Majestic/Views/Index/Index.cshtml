@@ -1,0 +1,44 @@
+﻿@model List<GetSpeakerVM>
+
+<main>
+    <div class="container-fluid px-4">
+        <h1 class="mt-4">Tables</h1>
+        <ol class="breadcrumb mb-4">
+            <li class="breadcrumb-item"><a asp-controller="dashboard" asp-action="index">Dashboard</a></li>
+            <li class="breadcrumb-item active">Tables</li>
+        </ol>
+        <a asp-action="Create" class="btn btn-success">Create</a>
+
+        <div class="card mb-4">
+            <div class="card-body">
+
+
+                <table id="datatablesSimple">
+                    <thead>
+                        <tr>
+                            <th>Image</th>
+                            <th>Title</th>
+                            <th>Bottom Text</th>
+                            <th>Settings</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td><img src="~/images/@item.Image" alt="Alternate Text" style="width:150px;" /></td>
+                                <td>@item.Name</td>
+                                <td>@item.Speciality</td>
+                                <td>
+                                    <a asp-action="update" asp-route-id="@item.Id" class="btn btn-warning">Edit</a>
+                                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Delete</a>
+                                    <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-info">Detail</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</main>

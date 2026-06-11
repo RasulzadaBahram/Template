@@ -1,0 +1,57 @@
+﻿@model RegisterVM
+
+<section id="register" style="padding: 80px 0;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 col-md-offset-3">
+
+                <div class="section-title wow fadeInUp" data-wow-delay="0.1s">
+                    <h2>Register</h2>
+                </div>
+
+                <form method="post" class="wow fadeInUp" data-wow-delay="0.4s">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="row">
+                        <div class="col-md-6 col-sm-6">
+                            <label>Name</label>
+                            <input asp-for="Name" class="form-control" placeholder="Name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <label>Surname</label>
+                            <input asp-for="Surname" class="form-control" placeholder="Surname" />
+                            <span asp-validation-for="Surname" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <label>Username</label>
+                            <input asp-for="UserName" class="form-control" placeholder="Username" />
+                            <span asp-validation-for="UserName" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <label>Email Address</label>
+                            <input asp-for="Email" class="form-control" placeholder="Email Address" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <label>Password</label>
+                            <input asp-for="Password" class="form-control" placeholder="Password" />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 col-sm-6">
+                            <label>Confirm Password</label>
+                            <input asp-for="ConfirmPassword" class="form-control" placeholder="Confirm Password" />
+                            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-12">
+                            <button type="submit" class="section-btn btn btn-default" style="margin-top: 16px;">
+                                Register
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</section>
